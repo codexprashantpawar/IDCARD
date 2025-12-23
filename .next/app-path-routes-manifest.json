@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/classes/page": "/admin/classes",
+  "/admin/dashboard/page": "/admin/dashboard",
+  "/admin/export/page": "/admin/export",
+  "/admin/print/page": "/admin/print",
+  "/admin/school/page": "/admin/school",
+  "/admin/students/page": "/admin/students",
+  "/login/page": "/login",
+  "/page": "/",
+  "/parent/add-student/page": "/parent/add-student",
+  "/parent/dashboard/page": "/parent/dashboard",
+  "/partner/dashboard/page": "/partner/dashboard",
+  "/partner/students/page": "/partner/students",
+  "/register/page": "/register",
+  "/school/classes/page": "/school/classes",
+  "/school/dashboard/page": "/school/dashboard",
+  "/school/export/page": "/school/export",
+  "/school/print/page": "/school/print",
+  "/school/school/page": "/school/school",
+  "/school/students/page": "/school/students"
+}

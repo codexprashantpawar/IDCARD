@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Sachin%20Deo/Desktop/Prashant%20Coding/Project%20ID%20CARD/Project%20ID%20CARD/School%20Id%20card%20UI/app/page.tsx"],"sourcesContent":["import { redirect } from \"next/navigation\"\n\nexport default function Page() {\n  redirect(\"/login\")\n}\n"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,IAAA,kSAAQ,EAAC;AACX"}}]
+}

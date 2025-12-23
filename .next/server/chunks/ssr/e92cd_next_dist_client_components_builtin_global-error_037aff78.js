@@ -1,0 +1,3 @@
+module.exports=[23780,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(42005);a.n(d("[project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},37441,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(42005);a.n(d("[project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/node_modules/next/dist/client/components/builtin/global-error.js"))},30707,a=>{"use strict";a.i(23780);var b=a.i(37441);a.n(b)}];
+
+//# sourceMappingURL=e92cd_next_dist_client_components_builtin_global-error_037aff78.js.map

@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/classes/page": "app/admin/classes/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/admin/export/page": "app/admin/export/page.js",
+  "/admin/print/page": "app/admin/print/page.js",
+  "/admin/school/page": "app/admin/school/page.js",
+  "/admin/students/page": "app/admin/students/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/parent/add-student/page": "app/parent/add-student/page.js",
+  "/parent/dashboard/page": "app/parent/dashboard/page.js",
+  "/partner/dashboard/page": "app/partner/dashboard/page.js",
+  "/partner/students/page": "app/partner/students/page.js",
+  "/register/page": "app/register/page.js",
+  "/school/classes/page": "app/school/classes/page.js",
+  "/school/dashboard/page": "app/school/dashboard/page.js",
+  "/school/export/page": "app/school/export/page.js",
+  "/school/print/page": "app/school/print/page.js",
+  "/school/school/page": "app/school/school/page.js",
+  "/school/students/page": "app/school/students/page.js"
+}

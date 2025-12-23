@@ -1,0 +1,10 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_global-error/page.js")
+R.c("server/chunks/ssr/e92cd_8bd5d46b._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__a730ee3d._.js")
+R.c("server/chunks/ssr/e92cd_next_dist_d437c7eb._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__7f2f948f._.js")
+R.c("server/chunks/ssr/e92cd_next_dist_036136c2._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d0617ba5._.js")
+R.c("server/chunks/ssr/670a2_School Id card UI__next-internal_server_app__global-error_page_actions_388acfb8.js")
+R.m(34307)
+module.exports=R.m(34307).exports

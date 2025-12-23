@@ -1,0 +1,170 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin/classes",
+      "regex": "^/admin/classes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/classes(?:/)?$"
+    },
+    {
+      "page": "/admin/dashboard",
+      "regex": "^/admin/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/dashboard(?:/)?$"
+    },
+    {
+      "page": "/admin/export",
+      "regex": "^/admin/export(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/export(?:/)?$"
+    },
+    {
+      "page": "/admin/print",
+      "regex": "^/admin/print(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/print(?:/)?$"
+    },
+    {
+      "page": "/admin/school",
+      "regex": "^/admin/school(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/school(?:/)?$"
+    },
+    {
+      "page": "/admin/students",
+      "regex": "^/admin/students(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/students(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/parent/add-student",
+      "regex": "^/parent/add\\-student(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/parent/add\\-student(?:/)?$"
+    },
+    {
+      "page": "/parent/dashboard",
+      "regex": "^/parent/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/parent/dashboard(?:/)?$"
+    },
+    {
+      "page": "/partner/dashboard",
+      "regex": "^/partner/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partner/dashboard(?:/)?$"
+    },
+    {
+      "page": "/partner/students",
+      "regex": "^/partner/students(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partner/students(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/school/classes",
+      "regex": "^/school/classes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/school/classes(?:/)?$"
+    },
+    {
+      "page": "/school/dashboard",
+      "regex": "^/school/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/school/dashboard(?:/)?$"
+    },
+    {
+      "page": "/school/export",
+      "regex": "^/school/export(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/school/export(?:/)?$"
+    },
+    {
+      "page": "/school/print",
+      "regex": "^/school/print(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/school/print(?:/)?$"
+    },
+    {
+      "page": "/school/school",
+      "regex": "^/school/school(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/school/school(?:/)?$"
+    },
+    {
+      "page": "/school/students",
+      "regex": "^/school/students(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/school/students(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

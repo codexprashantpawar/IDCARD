@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/3d860_Prashant Coding_Project ID CARD_Project ID CARD_School Id card UI_ff49d6bf._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__a730ee3d._.js")
+R.c("server/chunks/ssr/e92cd_next_dist_esm_build_templates_app-page_cfd45ab1.js")
+R.c("server/chunks/ssr/[root-of-the-server]__7f2f948f._.js")
+R.c("server/chunks/ssr/e92cd_next_dist_036136c2._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d0617ba5._.js")
+R.c("server/chunks/ssr/b7c98_Project ID CARD_Project ID CARD_School Id card UI_app_layout_tsx_8e503e7e._.js")
+R.c("server/chunks/ssr/e92cd_next_dist_client_components_d242121f._.js")
+R.c("server/chunks/ssr/e92cd_next_dist_client_components_builtin_forbidden_32d2d478.js")
+R.c("server/chunks/ssr/670a2_School Id card UI__next-internal_server_app__not-found_page_actions_3fe9f1e2.js")
+R.m(56901)
+module.exports=R.m(56901).exports

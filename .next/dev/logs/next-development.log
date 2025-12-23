@@ -1,0 +1,858 @@
+[00:00:19.107] Server  LOG      ✓ Ready in 13.3s
+[00:00:22.152] Server  LOG      ○ Compiling / ...
+[00:00:28.622] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:29.282] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:29.282] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/login","route":"/login"}
+[00:00:29.282] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378345168}
+[00:02:56.988] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/parent/dashboard","o":"http://localhost:3000/parent/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378493119}
+[00:03:03.328] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:03:03.328] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:03:14.791] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/add-student color: rgb(120, 120, 120) color: inherit {"dp":"/parent/add-student","o":"http://localhost:3000/parent/add-student","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378510933}
+[00:03:17.397] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/parent/dashboard","o":"http://localhost:3000/parent/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378513539}
+[00:03:24.650] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/add-student color: rgb(120, 120, 120) color: inherit {"dp":"/parent/add-student","o":"http://localhost:3000/parent/add-student","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378520771}
+[00:03:26.174] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/parent/dashboard","o":"http://localhost:3000/parent/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378522316}
+[00:03:27.989] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/add-student color: rgb(120, 120, 120) color: inherit {"dp":"/parent/add-student","o":"http://localhost:3000/parent/add-student","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378524102}
+[00:03:29.501] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/parent/dashboard","o":"http://localhost:3000/parent/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378525641}
+[00:03:31.513] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/add-student color: rgb(120, 120, 120) color: inherit {"dp":"/parent/add-student","o":"http://localhost:3000/parent/add-student","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378527636}
+[00:03:32.455] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/parent/dashboard","o":"http://localhost:3000/parent/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378528592}
+[00:03:34.097] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/add-student color: rgb(120, 120, 120) color: inherit {"dp":"/parent/add-student","o":"http://localhost:3000/parent/add-student","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378530221}
+[00:03:37.622] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/parent/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/parent/dashboard","o":"http://localhost:3000/parent/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378533762}
+[00:03:40.503] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378536647}
+[00:04:21.525] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378577657}
+[00:04:31.991] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378588116}
+[00:04:44.873] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378601020}
+[00:04:50.847] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378606991}
+[00:04:53.296] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/export color: rgb(120, 120, 120) color: inherit {"dp":"/admin/export","o":"http://localhost:3000/admin/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378609436}
+[00:04:58.801] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/school color: rgb(120, 120, 120) color: inherit {"dp":"/admin/school","o":"http://localhost:3000/admin/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378614936}
+[00:05:02.385] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/classes color: rgb(120, 120, 120) color: inherit {"dp":"/admin/classes","o":"http://localhost:3000/admin/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378618523}
+[00:05:04.574] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378620710}
+[00:05:36.923] Server  LOG      ✓ Compiled in 98ms
+[00:05:39.435] Server  LOG      ✓ Compiled in 77ms
+[00:05:42.979] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:43.155] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:05:43.155] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:05:43.155] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378659302}
+[00:07:04.227] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:04.547] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:07:04.670] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:07:04.670] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:07:04.670] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378740818}
+[00:08:57.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:57.397] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:08:57.397] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:57.397] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:08:57.397] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378853543}
+[00:09:42.484] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:42.763] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:09:42.897] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:42.897] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:09:42.897] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378899027}
+[00:09:45.676] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:45.896] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:09:46.020] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:46.020] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:09:46.020] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766378902167}
+[00:13:44.356] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:44.621] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:44.621] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:13:44.621] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379140764}
+[00:13:55.820] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:55.820] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:13:55.820] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379151964}
+[00:14:03.003] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379159144}
+[00:14:05.310] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379161454}
+[00:18:26.345] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:26.485] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:18:26.588] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:26.588] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:18:26.588] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379422736}
+[00:21:00.817] Server  LOG      ✓ Compiled in 75ms
+[00:21:04.099] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:04.312] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:04.312] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:21:04.312] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379580459}
+[00:21:05.374] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:05.537] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:21:05.537] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:05.537] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:21:05.537] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379581685}
+[00:21:08.118] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:08.289] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:08.289] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:21:08.289] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379584437}
+[00:26:42.055] Server  LOG      ✓ Compiled in 74ms
+[00:26:42.281] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\3d860_Prashant Coding_Project ID CARD_Project ID CARD_School Id card UI_2c380cff._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:26:42.288] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:26:42.367] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:26:42.370] Server  ERROR    ⨯ ReferenceError: SCHOOL is not defined
+[00:26:42.427] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\3d860_Prashant Coding_Project ID CARD_Project ID CARD_School Id card UI_2c380cff._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:26:42.428] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:26:42.430] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:26:42.431] Server  ERROR    ⨯ ReferenceError: SCHOOL is not defined
+[00:26:42.720] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:43.286] Browser ERROR   uncaughtError: ReferenceError: SCHOOL is not defined
+[00:26:43.287] Browser ERROR   uncaughtError: ReferenceError: SCHOOL is not defined
+[00:26:43.413] Server  LOG      ✓ Compiled in 93ms
+[00:26:44.285] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts:8:1
+Parsing ecmascript source code failed
+   6 |   PARTNER: 3,
+   7 |   SCHOOL:
+>  8 | } as const
+     | ^
+   9 |
+  10 | export type RoleId = (typeof ROLES)[keyof typeof ROLES]
+  11 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts [Client Component Browser]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [Client Component Browser]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Client Component Browser]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Server Component]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts [Client Component SSR]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [Client Component SSR]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Client Component SSR]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Server Component]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx [Server Component]
+[00:26:44.285] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts:8:1
+Parsing ecmascript source code failed
+   6 |   PARTNER: 3,
+   7 |   SCHOOL:
+>  8 | } as const
+     | ^
+   9 |
+  10 | export type RoleId = (typeof ROLES)[keyof typeof ROLES]
+  11 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts [Client Component Browser]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [Client Component Browser]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Client Component Browser]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Server Component]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts [Client Component SSR]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [Client Component SSR]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Client Component SSR]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [Server Component]
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx [Server Component]
+[00:26:45.058] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:26:45.059] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:26:45.060] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:26:45.177] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:26:45.177] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/types.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:26:45.177] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:26:45.561] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:46.278] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:46.278] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:26:46.278] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379922163}
+[00:26:47.288] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:47.288] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:26:47.288] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379922541}
+[00:26:49.252] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:49.419] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:49.419] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:26:49.419] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379925567}
+[00:26:50.518] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:50.682] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:26:50.682] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:26:50.682] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:26:50.682] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766379926830}
+[00:28:11.679] Server  LOG      ✓ Compiled in 120ms
+[00:28:12.284] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:12.284] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:12.284] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:12.284] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:15.282] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:15.283] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:15.283] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:15.283] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx:17:1
+Export clearAuthData doesn't exist in target module
+  15 |   LogOut,
+  16 | } from "lucide-react";
+> 17 | import { clearAuthData } from "@/lib/auth";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  18 | import { useRouter } from "next/navigation";
+  19 | import LogoImage from "@/asset/logo2.jpeg"; // adjust the path if needed
+  20 | import Image from "next/image";
+
+The export clearAuthData was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/lib/auth.ts [app-ssr] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx
+    ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx
+[00:28:16.404] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:17.278] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:28:17.278] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:28:17.278] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380013017}
+[00:28:17.290] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:28:17.290] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:28:17.290] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380012911}
+[00:28:20.649] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:20.822] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:28:20.822] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:28:20.822] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:28:20.822] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380016967}
+[00:28:44.323] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380040459}
+[00:28:47.967] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380044090}
+[00:31:10.959] Server  LOG      ✓ Compiled in 76ms
+[00:31:15.158] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:15.334] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:31:15.334] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:31:15.334] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:31:15.334] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380191475}
+[00:31:17.668] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380193803}
+[00:31:23.334] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:31:23.334] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:31:26.675] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380202821}
+[00:31:36.712] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/school color: rgb(120, 120, 120) color: inherit {"dp":"/admin/school","o":"http://localhost:3000/admin/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380212851}
+[00:31:41.648] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380217790}
+[00:31:48.802] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380224915}
+[00:31:50.343] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380226486}
+[00:31:52.294] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380228411}
+[00:31:53.444] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380229587}
+[00:31:57.955] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380234076}
+[00:31:59.228] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380235374}
+[00:32:01.884] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380237983}
+[00:32:03.920] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380240067}
+[00:32:45.744] Server  LOG      ✓ Compiled in 83ms
+[00:32:48.500] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:48.719] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:32:48.719] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:32:48.719] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380284868}
+[00:32:59.078] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:59.253] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:32:59.253] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:32:59.253] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380295395}
+[00:33:15.640] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:15.814] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:33:15.814] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:33:15.814] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380311959}
+[00:33:16.907] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:17.081] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:33:17.081] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:33:17.081] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380313226}
+[00:33:21.727] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:21.897] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:33:21.897] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:33:21.897] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:33:21.897] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380318045}
+[00:33:24.952] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380321099}
+[00:33:28.805] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380324944}
+[00:33:31.897] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380328034}
+[00:33:33.462] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380329608}
+[00:33:36.097] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380332205}
+[00:33:37.632] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380333778}
+[00:33:39.420] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/export color: rgb(120, 120, 120) color: inherit {"dp":"/admin/export","o":"http://localhost:3000/admin/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380335566}
+[00:33:40.419] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/school color: rgb(120, 120, 120) color: inherit {"dp":"/admin/school","o":"http://localhost:3000/admin/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380336566}
+[00:33:42.236] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/classes color: rgb(120, 120, 120) color: inherit {"dp":"/admin/classes","o":"http://localhost:3000/admin/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380338380}
+[00:33:43.805] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380339942}
+[00:34:18.396] Server  LOG      ✓ Compiled in 72ms
+[00:34:19.565] Server  LOG      ✓ Compiled in 86ms
+[00:34:25.059] Server  LOG      ✓ Compiled in 67ms
+[00:34:29.210] Server  LOG      ✓ Compiled in 72ms
+[00:34:33.919] Server  LOG      ✓ Compiled in 91ms
+[00:34:41.135] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:41.320] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:34:41.320] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:34:41.320] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380397468}
+[00:34:43.286] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380399428}
+[00:34:44.933] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380401079}
+[00:34:47.732] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:47.907] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:34:47.907] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:34:47.907] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:34:47.907] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380404052}
+[00:37:18.314] Server  LOG      ✓ Compiled in 54ms
+[00:37:21.367] Server  LOG      ✓ Compiled in 57ms
+[00:37:52.467] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380588614}
+[00:37:56.081] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380592223}
+[00:37:59.806] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380595939}
+[00:38:02.244] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380598387}
+[00:38:04.749] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380600851}
+[00:38:06.212] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380602350}
+[00:38:07.864] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/export color: rgb(120, 120, 120) color: inherit {"dp":"/admin/export","o":"http://localhost:3000/admin/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380604006}
+[00:38:09.727] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380605869}
+[00:38:14.297] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380610442}
+[00:38:17.593] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380613727}
+[00:38:24.030] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380620148}
+[00:38:25.550] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380621696}
+[00:40:43.672] Server  LOG      ✓ Compiled in 277ms
+[00:40:44.292] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx:3:1
+Export Sidebar doesn't exist in target module
+  1 | import type React from "react"
+  2 | import { Navbar } from "@/components/common/navbar"
+> 3 | import { Sidebar } from "@/components/common/sidebar"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | export default function ParentLayout({
+  6 |   children,
+
+The export Sidebar was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:40:44.292] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/school/layout.tsx:2:1
+Export Sidebar doesn't exist in target module
+  1 | import type React from "react";
+> 2 | import { Sidebar } from "@/components/common/sidebar";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Navbar } from "@/components/common/navbar";
+  4 |
+  5 | export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+
+The export Sidebar was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:40:44.292] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/admin/layout.tsx:23:1
+Export Sidebar doesn't exist in target module
+  21 |
+  22 | import type React from "react";
+> 23 | import { Sidebar } from "@/components/common/sidebar";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  24 | import { Navbar } from "@/components/common/navbar";
+  25 |
+  26 | export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+
+The export Sidebar was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:40:44.292] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/parent/layout.tsx:3:1
+Export Sidebar doesn't exist in target module
+  1 | import type React from "react"
+  2 | import { Navbar } from "@/components/common/navbar"
+> 3 | import { Sidebar } from "@/components/common/sidebar"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | export default function ParentLayout({
+  6 |   children,
+
+The export Sidebar was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:40:44.292] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/school/layout.tsx:2:1
+Export Sidebar doesn't exist in target module
+  1 | import type React from "react";
+> 2 | import { Sidebar } from "@/components/common/sidebar";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Navbar } from "@/components/common/navbar";
+  4 |
+  5 | export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+
+The export Sidebar was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:40:44.292] Browser ERROR   ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/admin/layout.tsx:23:1
+Export Sidebar doesn't exist in target module
+  21 |
+  22 | import type React from "react";
+> 23 | import { Sidebar } from "@/components/common/sidebar";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  24 | import { Navbar } from "@/components/common/navbar";
+  25 |
+  26 | export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+
+The export Sidebar was not found in module [project]/Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/components/common/sidebar.tsx [app-rsc] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:40:50.602] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:50.781] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:40:50.781] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:40:50.782] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:40:50.782] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380766922}
+[00:40:53.965] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380770112}
+[00:40:57.435] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380773573}
+[00:40:59.397] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380775539}
+[00:41:02.309] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380778456}
+[00:41:03.951] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380780096}
+[00:41:05.694] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766380781833}
+[00:45:32.677] Server  LOG      ✓ Compiled in 85ms
+[00:45:35.798] Server  LOG      ✓ Compiled in 67ms
+[00:49:21.097] Server  LOG      ✓ Compiled in 85ms
+[00:49:21.537] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:23.283] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:49:23.283] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:49:23.283] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381278589}
+[00:49:25.503] Server  LOG      ✓ Compiled in 116ms
+[00:49:50.390] Server  LOG      ✓ Compiled in 129ms
+[00:49:50.670] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:51.278] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:49:51.278] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/admin/dashboard","route":"/admin/dashboard"}
+[00:49:51.278] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381307325}
+[00:49:55.085] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381311224}
+[00:49:55.395] Browser WARN    Image with src "http://localhost:3000/_next/static/media/logo2.0f536397.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:49:58.957] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381315100}
+[00:50:00.941] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381317086}
+[00:50:02.409] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381318548}
+[00:50:09.387] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381325533}
+[00:50:16.544] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381332685}
+[00:50:19.358] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381335504}
+[00:50:21.924] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381338071}
+[00:50:24.473] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381340620}
+[00:50:25.007] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `ExportData`. 
+[00:50:25.007] Browser LOG     Student Id=1 Status=accept
+[00:50:25.007] Browser LOG     Student Id=8 Status=accept
+[00:50:25.007] Browser LOG     Student Id=12 Status=Pending
+[00:50:25.007] Browser LOG     Student Id=19 Status=Pending
+[00:50:25.007] Browser LOG     Student Id=18 Status=Pending
+[00:50:25.007] Browser LOG     Student Id=16 Status=Pending
+[00:50:25.007] Browser LOG     Student Id=11 Status=reject
+[00:50:25.007] Browser LOG     Student Id=17 Status=Pending
+[00:50:25.007] Browser LOG     Student Id=15 Status=accept
+[00:50:25.185] Browser LOG     Student Id=1 Status=accept
+[00:50:25.185] Browser LOG     Student Id=8 Status=accept
+[00:50:25.185] Browser LOG     Student Id=16 Status=Pending
+[00:50:25.185] Browser LOG     Student Id=12 Status=Pending
+[00:50:25.185] Browser LOG     Student Id=19 Status=Pending
+[00:50:25.185] Browser LOG     Student Id=17 Status=Pending
+[00:50:25.185] Browser LOG     Student Id=18 Status=Pending
+[00:50:25.185] Browser LOG     Student Id=15 Status=accept
+[00:50:25.185] Browser LOG     Student Id=11 Status=reject
+[00:50:33.261] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381349405}
+[00:50:35.535] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:35.711] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:50:35.711] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:50:35.711] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:50:35.711] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381351850}
+[00:50:36.839] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:37.020] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:50:37.020] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:50:37.020] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381353156}
+[00:50:38.186] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381354329}
+[00:50:39.855] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381356002}
+[00:50:41.328] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381357445}
+[00:50:42.536] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381358676}
+[00:50:44.370] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381360516}
+[00:50:44.879] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `ExportData`. 
+[00:50:44.879] Browser LOG     Student Id=11 Status=reject
+[00:50:44.879] Browser LOG     Student Id=8 Status=accept
+[00:50:44.879] Browser LOG     Student Id=19 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=17 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=12 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=1 Status=accept
+[00:50:44.879] Browser LOG     Student Id=18 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=16 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=15 Status=accept
+[00:50:44.879] Browser LOG     Student Id=12 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=8 Status=accept
+[00:50:44.879] Browser LOG     Student Id=11 Status=reject
+[00:50:44.879] Browser LOG     Student Id=15 Status=accept
+[00:50:44.879] Browser LOG     Student Id=18 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=1 Status=accept
+[00:50:44.879] Browser LOG     Student Id=16 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=19 Status=Pending
+[00:50:44.879] Browser LOG     Student Id=17 Status=Pending
+[00:50:53.710] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:53.842] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:50:53.842] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/settings","route":"/school/settings"}
+[00:50:53.842] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/settings color: rgb(120, 120, 120) color: inherit {"dp":"/school/settings","o":"http://localhost:3000/school/settings","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381369978}
+[00:51:25.584] Server  LOG      ✓ Compiled in 62ms
+[00:51:25.892] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:26.277] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:51:26.277] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/settings","route":"/school/settings"}
+[00:51:26.277] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/settings color: rgb(120, 120, 120) color: inherit {"dp":"/school/settings","o":"http://localhost:3000/school/settings","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381402262}
+[00:53:29.719] Server  LOG      ✓ Compiled in 107ms
+[00:53:30.005] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:31.279] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:53:31.279] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/settings","route":"/school/settings"}
+[00:53:31.279] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/settings color: rgb(120, 120, 120) color: inherit {"dp":"/school/settings","o":"http://localhost:3000/school/settings","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381526829}
+[00:53:45.691] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:46.060] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `ExportData`. 
+[00:53:46.060] Browser LOG     Student Id=1 Status=accept
+[00:53:46.060] Browser LOG     Student Id=18 Status=Pending
+[00:53:46.060] Browser LOG     Student Id=8 Status=accept
+[00:53:46.060] Browser LOG     Student Id=15 Status=accept
+[00:53:46.060] Browser LOG     Student Id=12 Status=Pending
+[00:53:46.060] Browser LOG     Student Id=17 Status=Pending
+[00:53:46.060] Browser LOG     Student Id=19 Status=Pending
+[00:53:46.060] Browser LOG     Student Id=16 Status=Pending
+[00:53:46.060] Browser LOG     Student Id=11 Status=reject
+[00:53:46.060] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:53:46.060] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/export","route":"/school/export"}
+[00:53:46.060] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381542207}
+[00:53:53.334] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381549481}
+[00:53:53.661] Browser WARN    Image with src "http://localhost:3000/_next/static/media/logo2.0f536397.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:53:59.101] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381555246}
+[00:54:38.769] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:39.277] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:54:39.277] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:54:39.277] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381595306}
+[00:54:44.424] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:44.594] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:54:44.595] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:54:44.595] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:54:44.595] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381600731}
+[00:55:03.181] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381619316}
+[00:55:04.496] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381620641}
+[00:55:07.568] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381623695}
+[00:55:11.109] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/classes color: rgb(120, 120, 120) color: inherit {"dp":"/school/classes","o":"http://localhost:3000/school/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381627256}
+[00:55:13.478] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381629618}
+[00:56:53.696] Server  LOG      ✓ Compiled in 222ms
+[00:56:54.025] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:55.282] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:56:55.282] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:56:55.282] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381730793}
+[00:56:58.710] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:58.868] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:56:58.868] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[00:56:58.869] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381735014}
+[00:57:00.744] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381736886}
+[00:57:02.239] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381738333}
+[00:57:05.021] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381741164}
+[00:57:05.539] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `ExportData`. 
+[00:57:05.539] Browser LOG     Student Id=11 Status=reject
+[00:57:05.539] Browser LOG     Student Id=15 Status=accept
+[00:57:05.539] Browser LOG     Student Id=1 Status=accept
+[00:57:05.539] Browser LOG     Student Id=8 Status=accept
+[00:57:05.539] Browser LOG     Student Id=12 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=19 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=17 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=18 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=16 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=12 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=17 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=16 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=18 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=11 Status=reject
+[00:57:05.539] Browser LOG     Student Id=8 Status=accept
+[00:57:05.539] Browser LOG     Student Id=19 Status=Pending
+[00:57:05.539] Browser LOG     Student Id=1 Status=accept
+[00:57:05.539] Browser LOG     Student Id=15 Status=accept
+[00:57:06.366] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:06.491] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:57:06.491] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/settings","route":"/school/settings"}
+[00:57:06.491] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/settings color: rgb(120, 120, 120) color: inherit {"dp":"/school/settings","o":"http://localhost:3000/school/settings","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381742629}
+[00:57:28.655] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:28.800] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:57:29.014] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:57:29.014] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/export","route":"/school/export"}
+[00:57:29.014] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381765051}
+[00:57:29.014] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `ExportData`. 
+[00:57:29.014] Browser LOG     Student Id=12 Status=Pending
+[00:57:29.014] Browser LOG     Student Id=16 Status=Pending
+[00:57:29.014] Browser LOG     Student Id=18 Status=Pending
+[00:57:29.014] Browser LOG     Student Id=1 Status=accept
+[00:57:29.014] Browser LOG     Student Id=15 Status=accept
+[00:57:29.014] Browser LOG     Student Id=8 Status=accept
+[00:57:29.014] Browser LOG     Student Id=11 Status=reject
+[00:57:29.014] Browser LOG     Student Id=19 Status=Pending
+[00:57:29.014] Browser LOG     Student Id=17 Status=Pending
+[00:57:31.082] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381767221}
+[00:57:32.234] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/classes color: rgb(120, 120, 120) color: inherit {"dp":"/school/classes","o":"http://localhost:3000/school/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381768380}
+[00:57:34.149] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381770293}
+[00:57:35.890] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381771970}
+[00:57:36.073] Browser LOG     Student Id=8 Status=accept
+[00:57:36.073] Browser LOG     Student Id=1 Status=accept
+[00:57:36.073] Browser LOG     Student Id=11 Status=reject
+[00:57:36.073] Browser LOG     Student Id=12 Status=Pending
+[00:57:36.073] Browser LOG     Student Id=15 Status=accept
+[00:57:36.074] Browser LOG     Student Id=16 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=17 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=18 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=19 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=8 Status=accept
+[00:57:36.074] Browser LOG     Student Id=1 Status=accept
+[00:57:36.074] Browser LOG     Student Id=16 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=15 Status=accept
+[00:57:36.074] Browser LOG     Student Id=11 Status=reject
+[00:57:36.074] Browser LOG     Student Id=17 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=12 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=19 Status=Pending
+[00:57:36.074] Browser LOG     Student Id=18 Status=Pending
+[00:58:17.692] Server  LOG      ✓ Compiled in 101ms
+[00:58:21.853] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:22.138] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:58:22.138] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/export","route":"/school/export"}
+[00:58:22.138] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381818279}
+[00:58:24.921] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381821066}
+[00:58:27.039] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381823125}
+[00:58:27.987] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381824133}
+[00:58:29.536] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381825678}
+[00:58:30.803] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381826943}
+[00:58:57.619] Server  LOG      ✓ Compiled in 64ms
+[00:59:28.056] Server  LOG      ✓ Compiled in 116ms
+[00:59:31.635] Server  LOG      ✓ Compiled in 110ms
+[01:00:14.334] Server  LOG      ✓ Compiled in 104ms
+[01:00:14.357] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Desktop/Prashant Coding/Project ID CARD/Project ID CARD/School Id card UI/app/school/school/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[01:00:14.784] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:00:16.289] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:00:16.289] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/dashboard","route":"/school/dashboard"}
+[01:00:16.289] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381931530}
+[01:01:16.569] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381992714}
+[01:01:18.145] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381994270}
+[01:01:21.251] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381997354}
+[01:01:22.109] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381998251}
+[01:01:22.784] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766381998924}
+[01:01:23.958] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382000105}
+[01:01:25.003] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/classes color: rgb(120, 120, 120) color: inherit {"dp":"/school/classes","o":"http://localhost:3000/school/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382001149}
+[01:01:27.478] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382003577}
+[01:01:29.025] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/classes color: rgb(120, 120, 120) color: inherit {"dp":"/school/classes","o":"http://localhost:3000/school/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382005085}
+[01:01:32.659] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382008802}
+[01:01:34.689] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382010800}
+[01:01:35.806] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382011930}
+[01:01:37.078] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382013181}
+[01:01:38.477] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382014601}
+[01:01:39.728] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/classes color: rgb(120, 120, 120) color: inherit {"dp":"/school/classes","o":"http://localhost:3000/school/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382015867}
+[01:01:50.085] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382026232}
+[01:01:50.410] Browser WARN    Image with src "http://localhost:3000/_next/static/media/logo2.0f536397.jpeg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:01:54.156] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382030288}
+[01:01:56.626] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/students color: rgb(120, 120, 120) color: inherit {"dp":"/admin/students","o":"http://localhost:3000/admin/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382032759}
+[01:01:58.073] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/print color: rgb(120, 120, 120) color: inherit {"dp":"/admin/print","o":"http://localhost:3000/admin/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382034210}
+[01:01:59.691] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/export color: rgb(120, 120, 120) color: inherit {"dp":"/admin/export","o":"http://localhost:3000/admin/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382035827}
+[01:02:02.109] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/school color: rgb(120, 120, 120) color: inherit {"dp":"/admin/school","o":"http://localhost:3000/admin/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382038251}
+[01:02:04.224] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/classes color: rgb(120, 120, 120) color: inherit {"dp":"/admin/classes","o":"http://localhost:3000/admin/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382040247}
+[01:02:05.958] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/admin/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/admin/dashboard","o":"http://localhost:3000/admin/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382042101}
+[01:02:09.712] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/login color: rgb(120, 120, 120) color: inherit {"dp":"/login","o":"http://localhost:3000/login","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382045857}
+[01:02:18.042] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382054187}
+[01:07:04.116] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382340231}
+[01:07:04.866] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382340984}
+[01:07:05.905] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382342048}
+[01:07:25.872] Server  LOG      ✓ Compiled in 75ms
+[01:07:42.776] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382378903}
+[01:07:44.092] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382380223}
+[01:07:45.504] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382381605}
+[01:07:46.257] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382382375}
+[01:07:46.896] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382383009}
+[01:07:48.185] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382384295}
+[01:08:34.770] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[root-of-the-server]__04e60abd._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.771] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.776] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\e92cd_next_dist_7cc3656e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.779] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.780] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\trace\tracer.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.786] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.789] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.790] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.791] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.792] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.797] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.798] Server  ERROR    ⨯ ReferenceError: app is not defined
+[01:08:34.800] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[root-of-the-server]__04e60abd._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.801] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.802] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\e92cd_next_dist_7cc3656e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.803] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.803] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\trace\tracer.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.805] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.806] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.809] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.810] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.810] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.811] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.811] Server  ERROR    ⨯ ReferenceError: app is not defined
+[01:08:34.841] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[root-of-the-server]__04e60abd._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.841] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.842] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\e92cd_next_dist_7cc3656e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.845] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.846] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\trace\tracer.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.847] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.847] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.848] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.848] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.848] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.849] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.850] Server  ERROR    ⨯ ReferenceError: app is not defined
+[01:08:34.852] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[root-of-the-server]__04e60abd._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.853] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.853] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\e92cd_next_dist_7cc3656e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.856] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.857] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\trace\tracer.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.858] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.859] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.859] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.860] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.861] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.862] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:34.863] Server  ERROR    ⨯ ReferenceError: app is not defined
+[01:08:36.723] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[root-of-the-server]__04e60abd._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.725] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.726] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\e92cd_next_dist_7cc3656e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.729] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.730] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\trace\tracer.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.731] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.732] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.733] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.733] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.734] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.735] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.736] Server  ERROR    ⨯ ReferenceError: app is not defined
+[01:08:36.737] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[root-of-the-server]__04e60abd._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.738] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\[turbopack]_runtime.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.739] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\.next\dev\server\chunks\ssr\e92cd_next_dist_7cc3656e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.742] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.742] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\trace\tracer.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.745] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.745] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.746] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.746] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.747] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.748] Server  ERROR   C:\Users\Sachin Deo\Desktop\Prashant Coding\Project ID CARD\Project ID CARD\School Id card UI\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[01:08:36.748] Server  ERROR    ⨯ ReferenceError: app is not defined
+[01:08:36.919] Browser ERROR   uncaughtError: ReferenceError: app is not defined
+[01:08:53.183] Server  LOG      ✓ Compiled in 117ms
+[01:09:41.247] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:09:41.536] Browser WARN    Image with src "/_next/static/media/logo2.0f536397.jpeg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[01:09:41.537] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:09:41.537] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/school/export","route":"/school/export"}
+[01:09:41.537] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/export color: rgb(120, 120, 120) color: inherit {"dp":"/school/export","o":"http://localhost:3000/school/export","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382497648}
+[01:09:43.310] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/school color: rgb(120, 120, 120) color: inherit {"dp":"/school/school","o":"http://localhost:3000/school/school","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382499449}
+[01:09:46.460] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/classes color: rgb(120, 120, 120) color: inherit {"dp":"/school/classes","o":"http://localhost:3000/school/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382502606}
+[01:09:50.956] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382507094}
+[01:09:51.643] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382507785}
+[01:09:56.725] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/print color: rgb(120, 120, 120) color: inherit {"dp":"/school/print","o":"http://localhost:3000/school/print","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382512871}
+[01:10:01.637] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/students color: rgb(120, 120, 120) color: inherit {"dp":"/school/students","o":"http://localhost:3000/school/students","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382517762}
+[01:10:02.437] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/school/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/school/dashboard","o":"http://localhost:3000/school/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1766382518577}
